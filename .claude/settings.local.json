@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:nycacc.app)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(PLAYWRIGHT_BROWSERS_PATH=0 npx playwright:*)",
+      "Bash(PLAYWRIGHT_BROWSERS_PATH=0 node:*)",
+      "Bash(node fetch-cats.js:*)",
+      "Bash(ls:*)",
+      "Bash(node find-attention-seekers.js:*)",
+      "Bash(node -e:*)",
+      "Bash(node find-attention-seekers-better.js)",
+      "Bash(cat:*)"
+    ]
+  }
+}

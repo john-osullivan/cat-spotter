@@ -1,0 +1,135 @@
+# Cat Adoption Search Configuration
+# Last Updated: 2026-01-06
+
+# Search Criteria
+criteria:
+  attention_seeking: true
+  description: "Cats that genuinely seek or demand attention from their humans"
+
+  compatibility:
+    must_tolerate_cats: true
+    must_tolerate_children: true
+    notes: "Entering home with existing cat; planning children within 2 years"
+
+  weight_preference:
+    max_pounds: 12
+    priority: low  # Deprioritized during search
+
+  age_preference:
+    max_years: 3
+    priority: low  # Deprioritized during search
+
+# Search Methodology
+methodology:
+  attention_seeking_indicators:
+    - "Velcro" or "shadow" descriptions
+    - Follows humans room to room
+    - Actively seeks interaction
+    - Constantly wants to be near people
+    - Described as needy, clingy, or attention-demanding
+
+  attention_seeking_exclusions:
+    - Independent or low-maintenance descriptions
+    - Shy or takes time to warm up (even if eventually affectionate)
+    - Likes attention "on their terms" or when they choose
+    - Content to be alone or in own space
+    - Describes as "cuddle bug" BUT also "shy" and "comes when ready"
+
+  report_priority:
+    1_highest: "Foster reports (most recent, real home experience)"
+    2_high: "Volunteer reports"
+    3_medium: "Member of public reports (previous owner)"
+    4_low: "Initial shelter assessments (often stress-influenced)"
+
+    notes: |
+      Foster reports often contradict initial shelter assessments.
+      Cats described as "fearful" or "adult-only" in shelter may be
+      affectionate and adaptable in foster care. Always prioritize
+      later reports over initial assessments.
+
+# Analysis Method
+analysis_method: "agentic_inference"
+notes: |
+  Deterministic pattern matching (regex) produces too many false positives
+  and false negatives. Use AI inference to understand context and nuance.
+
+  Example false positive: "doesn't need constant attention" matches on
+  "constant attention" without understanding negation.
+
+  Example false negative: Description says "cuddle bug" but also mentions
+  "shy" and "prefers to come when ready" - not actually attention-seeking.
+
+# Current Results (2026-01-06)
+current_results:
+  total_cats_analyzed: 270
+  attention_seeking_cats: 25
+
+  final_candidates:
+    top_matches:
+      - name: "Gumish"
+        id: "unknown"
+        reason: "Documented history with both cats and children"
+        evidence: "Lived with cats in previous home AND lived with children in previous home"
+
+      - name: "Hubba Bubba"
+        id: "unknown"
+        reason: "Member of public confirms child-friendly AND cat-friendly"
+        evidence: "Comfortable being handled by children and adults; great history with other feline friends"
+        notes: "Shelter recommended 'adult-only' but actual evidence contradicts this"
+
+    potential_matches:
+      - name: "Toca Boca"
+        reason: "Lived with cats, gentle temperament"
+        evidence: "Lived with cats in previous home; described as sweetest companion"
+
+      - name: "Boom Chocolatta"
+        reason: "Lived with cats, open to older children"
+        evidence: "Lived with cats; would love another cat to play with; open to older children (not tiny humans)"
+
+  all_attention_seeking_cats:
+    - Akela
+    - Batgirl
+    - Batman
+    - Boom Chocolatta
+    - Cardi
+    - Dr. Mouse
+    - Gumish
+    - Hubba Bubba
+    - Ice-Cream Nose
+    - Jay
+    - Leonard
+    - Lola
+    - Marni
+    - Mirinda
+    - Mosaic
+    - Muñeca
+    - Nillo
+    - Nori
+    - Papi Chulo
+    - Roy
+    - Slater
+    - Sunny
+    - Tiger
+    - Toca Boca
+    - Tom Tom
+
+# Important Findings
+key_insights:
+  - "Only 25 out of 270 cats (9.3%) genuinely seek/demand attention"
+  - "Only 1-2 cats meet all criteria (attention-seeking + cats + children)"
+  - "Foster reports often more positive than initial shelter assessments"
+  - "Shelter stress causes false 'fearful' or 'adult-only' classifications"
+  - "'Velcro' is rare - only Leonard explicitly described this way"
+
+  contradictions_found:
+    - cat: "Cardi"
+      initial: "Adult-only, no other cats/dogs"
+      foster: "Sweet, affectionate, highly adaptable"
+
+    - cat: "Papi Chulo"
+      initial: "Adult-only, bite/scratch history"
+      foster: "Loving, cuddly, no aggression shown"
+
+    - cat: "Hubba Bubba"
+      initial: "Calm, quiet adult-only home recommended"
+      public_report: "Comfortable with children and adults, great with cats"
